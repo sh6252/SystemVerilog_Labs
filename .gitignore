@@ -1,0 +1,8 @@
+.simvision/
+xcelium.d/
+waves.shm/
+cov_work/
+
+xrun.*
+*.log
+*.diag
